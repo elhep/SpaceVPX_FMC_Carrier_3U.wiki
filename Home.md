@@ -12,6 +12,8 @@ Module features:
 - Gigabit transceivers routed to FMC
 - On board LPSDRAM
 
+![](https://github.com/gkasprow/SpaceVPX_FMC_Carrier_3U/blob/master/IMG/render.png)
+
 ![](https://github.com/gkasprow/SpaceVPX_FMC_Carrier_3U/blob/master/IMG/3U_side.png)
 
 ![](https://github.com/gkasprow/SpaceVPX_FMC_Carrier_3U/blob/master/IMG/3U_top.png)
